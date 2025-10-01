@@ -1,0 +1,53 @@
+  body {
+    margin: 0;
+    background: linear-gradient(135deg, #4a003f, #1b0000);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #eee;
+  }
+
+  .menu-container {
+    background: #1f1f1f;
+    padding: 50px 60px;
+    border-radius: 20px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.8);
+    width: 360px;
+    text-align: center;
+    border: 3px solid #4caf50;
+  }
+
+  .logo {
+    max-width: 110px;
+    margin-bottom: 30px;
+    filter: drop-shadow(0 0 5px #4caf50);
+  }
+
+  h1 {
+    font-size: 26px;
+    margin-bottom: 50px;
+    font-weight: 700;
+  }
+
+  .rr {
+    display: block;
+    width: 100%;
+    background: #4caf50;
+    border: none;
+    border-radius: 18px;
+    padding: 20px 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 20px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(76, 175, 80, 0.5);
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+
+  .btn:hover {
+    background: #3a8a3a;
+    transform: scale(1.08);
+  }
